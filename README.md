@@ -26,3 +26,5 @@ CGPA = ((117 × 9.02) + (4 × 1)) / 117
 ## Purpose
 
 Built to help students quickly estimate CGPA changes after grade improvements without manual calculations.
+
+Give a star if you like the project.
